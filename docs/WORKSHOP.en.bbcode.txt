@@ -9,10 +9,10 @@ Open Wild's Network, find the Scavengers category on the Basic page, and purchas
 
 [h2]Features[/h2]
 [list]
-[*]Five independent suppliers: 3D printer filament, scrap metal, common electronic components, asteroid ore, and empty wine bottles.
+[*]Nine independent suppliers: 3D printer filament, scrap metal, common electronic components, asteroid ore, empty wine bottles, glass shards, cables, empty beer bottles, and screws.
 [*]The first visit is the day after purchase, followed by one visit every three days. These suppliers arrive in addition to the normal random customers.
 [*]For the four material routes: Tier I brings 6 loose resources and 2 junk items. Tier II brings 2 resource crates and 4 junk items. Tier III brings 3 resource crates and 6 junk items.
-[*]The bottle team brings 6 / 12 / 18 original empty wine bottles at tiers I / II / III, with no junk and no crates. Service fees are 200 / 300 / 450 credits. The bottles retain their original winemaking functionality.
+[*]The wine bottle, glass shard, cable, empty beer bottle and screw teams each bring 6 / 12 / 18 original loose items at tiers I / II / III, with no junk and no crates. Each uses service fees of 200 / 300 / 450 credits. Wine bottles retain their original winemaking functionality.
 [*]Resource crates make large deliveries easier to receive and store. Each occupies 3×3 cells and opens into 6 units of its resource. Double-click an owned crate to unpack it; leave enough storage space first.
 [*]Pick individual goods at regular prices, or buy the entire remaining shipment, including junk. Wholesale is half price on that team's first visit and 15% off on later visits.
 [*]Upgrades improve the same team's cargo without adding duplicate lower-tier visitors, resetting the delivery date, or renewing the first-visit discount.

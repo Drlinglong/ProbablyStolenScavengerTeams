@@ -19,7 +19,7 @@ root = Path(__file__).resolve().parents[1]
 package = root / 'package' / 'ScavengerTeams'
 manifest = ET.parse(package / 'manifest.xml').getroot()
 assert manifest.findtext('ID') == 'ps_scavenger_teams'
-assert manifest.findtext('ModVersion') == '0.4.0-dev'
+assert manifest.findtext('ModVersion') == '0.4.0'
 assert manifest.findtext('GameVersions/Version') == '0.46D'
 assert manifest.findtext('Assemblies/Assembly') == 'ScavengerTeams.dll'
 assert not list(manifest.find('Capabilities'))
@@ -76,7 +76,7 @@ source_sizes = {p.name: len(p.read_text(encoding='utf-8').splitlines()) for p in
 assert all(size <= 500 for size in source_sizes.values())
 receipt = {
     'date': '2026-12-02',
-    'status': '0.4.0 local candidate; four new loose routes and ten-option phone pending in-game testing',
+    'status': '0.4.0 release; user confirmed four new loose routes work in game',
     'game_build': '26525552',
     'game_bundle_version': '0.46D',
     'mod_version': manifest.findtext('ModVersion'),

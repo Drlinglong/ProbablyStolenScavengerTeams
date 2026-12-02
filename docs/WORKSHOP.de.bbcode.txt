@@ -9,10 +9,10 @@ Das Herstellen und Aufrüsten von Ausrüstung kann zur Geduldsprobe werden, soba
 
 [h2]Features[/h2]
 [list]
-[*]Fünf unabhängige Lieferanten: 3D-Drucker-Filament, Altmetall, gewöhnliche elektronische Komponenten, Asteroidenerz und leere Weinflaschen.
+[*]Neun unabhängige Lieferanten: 3D-Drucker-Filament, Altmetall, gewöhnliche elektronische Komponenten, Asteroidenerz, leere Weinflaschen, Glasscherben, Kabel, leere Bierflaschen und Schrauben.
 [*]Der erste Besuch findet am Tag nach dem Kauf statt, danach folgt alle drei Tage ein Besuch. Diese Lieferanten kommen zusätzlich zu den normalen zufälligen Kunden.
 [*]Für die vier Materialteams gilt: Stufe I bringt 6 lose Ressourcen und 2 Gerümpelgegenstände. Stufe II bringt 2 Ressourcenkisten und 4 Gerümpelgegenstände. Stufe III bringt 3 Ressourcenkisten und 6 Gerümpelgegenstände.
-[*]Das Flaschenteam bringt auf Stufe I / II / III jeweils 6 / 12 / 18 originale leere Weinflaschen, ohne Gerümpel und ohne Kisten. Dienstgebühren: 200 / 300 / 450 Credits. Die Flaschen behalten ihre ursprüngliche Funktion zur Weinherstellung.
+[*]Die Teams für Weinflaschen, Glasscherben, Kabel, Bierflaschen und Schrauben bringen auf Stufe I / II / III jeweils 6 / 12 / 18 originale lose Gegenstände, ohne Gerümpel und Kisten. Dienstgebühren: jeweils 200 / 300 / 450 Credits. Weinflaschen behalten ihre ursprüngliche Funktion zur Weinherstellung.
 [*]Ressourcenkisten erleichtern die Annahme und Lagerung großer Lieferungen. Jede belegt 3×3 Felder und lässt sich in 6 Einheiten der jeweiligen Ressource auspacken. Doppelklicke auf eine Kiste in deinem Besitz, um sie auszupacken; sorge vorher für ausreichend Lagerplatz.
 [*]Kaufe einzelne Waren zum regulären Preis oder die gesamte verbleibende Lieferung einschließlich Gerümpel. Beim ersten Besuch des jeweiligen Teams kostet der Großhandel die Hälfte, bei späteren Besuchen gibt es 15 % Rabatt.
 [*]Aufrüstungen verbessern die Ladung desselben Teams, ohne zusätzliche Besucher niedrigerer Stufen hinzuzufügen, den Liefertermin zurückzusetzen oder den Rabatt für den ersten Besuch zu erneuern.

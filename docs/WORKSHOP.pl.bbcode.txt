@@ -9,10 +9,10 @@ Otwórz Sieć Wilda, znajdź kategorię Zbieracze złomu na stronie Podstawowe i
 
 [h2]Funkcje[/h2]
 [list]
-[*]Pięciu niezależnych dostawców: filament do drukarki 3D, złom, podstawowe komponenty elektroniczne, ruda z asteroid i puste butelki po winie.
+[*]Dziewięciu niezależnych dostawców: filament do drukarki 3D, złom, podstawowe komponenty elektroniczne, ruda z asteroid, puste butelki po winie, odłamki szkła, przewody, puste butelki po piwie i śruby.
 [*]Pierwsza wizyta odbywa się dzień po zakupie, a następnie dostawcy odwiedzają cię raz na trzy dni. Przyjeżdżają niezależnie od zwykłych, losowych klientów.
 [*]Dla czterech ekip dostarczających materiały: Poziom I zapewnia 6 luzem dostarczonych surowców i 2 śmieci. Poziom II zapewnia 2 skrzynie z surowcami i 4 śmieci. Poziom III zapewnia 3 skrzynie z surowcami i 6 śmieci.
-[*]Ekipa butelek przynosi 6 / 12 / 18 oryginalnych pustych butelek po winie na poziomach I / II / III, bez śmieci i skrzyń. Opłaty za usługę: 200 / 300 / 450 kredytów. Butelki zachowują pierwotne zastosowanie do produkcji wina.
+[*]Ekipy butelek po winie, szkła, przewodów, butelek po piwie i śrub przynoszą po 6 / 12 / 18 oryginalnych przedmiotów luzem na poziomach I / II / III, bez śmieci i skrzyń. Każda usługa kosztuje 200 / 300 / 450 kredytów. Butelki po winie zachowują pierwotne zastosowanie do produkcji wina.
 [*]Skrzynie z surowcami ułatwiają odbieranie i przechowywanie dużych dostaw. Każda zajmuje 3×3 pola i zawiera 6 jednostek danego surowca. Kliknij dwukrotnie posiadaną skrzynię, aby ją rozpakować; najpierw zostaw wystarczająco dużo wolnego miejsca w magazynie.
 [*]Kupuj pojedyncze towary po zwykłych cenach albo całą pozostałą dostawę, włącznie ze śmieciami. Przy pierwszej wizycie danej ekipy zakupy hurtowe kosztują połowę ceny, a przy kolejnych wizytach są tańsze o 15%.
 [*]Ulepszenia zwiększają ładunek tej samej ekipy, nie dodając zduplikowanych dostawców niższego poziomu, nie resetując terminu dostawy ani nie odnawiając zniżki za pierwszą wizytę.

@@ -1,8 +1,6 @@
-> Development candidate 0.4.0-dev adds glass shards, cables, empty beer bottles and screws. Each new route sells 6 / 12 / 18 loose native items, no junk or crates, for 200 / 300 / 450 credits. Nine teams share the phone contact. This candidate is pending in-game testing; the public release remains 0.3.0. See [candidate notes](docs/CANDIDATE_0.4.0.zh-CN.md).
+# Wild's Scavenger Teams — 0.4.0
 
-# Wild's Scavenger Teams — 0.3.0
-
-Reliable material and empty wine-bottle deliveries for Probably Stolen, purchased through Wild's Network. The author has confirmed the five supply routes and the independent phone pause/resume controls work in game on 0.46D.
+Reliable material and empty wine-bottle deliveries for Probably Stolen, purchased through Wild's Network. The author has confirmed the existing five routes and phone controls, and separately tested the four new routes on 0.46D. Glass shards, cables, empty beer bottles and screws arrive as 6 / 12 / 18 loose original items, with no junk or crates.
 
 [简体中文](README.zh-CN.md) · [Build instructions](docs/BUILD.md) · [MIT license](LICENSE) · [GitHub source](https://github.com/Drlinglong/ProbablyStolenScavengerTeams) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3835169100)
 
@@ -10,7 +8,7 @@ Reliable material and empty wine-bottle deliveries for Probably Stolen, purchase
 
 ## Play
 
-Find **Scavengers** on the **Basic** page of Wild's Network. Each of the five resources has three service tiers. The first visit arrives the day after purchase, then every three days, in addition to the normal random customers.
+Find **Scavengers** on the **Basic** page of Wild's Network. Each of the nine resources has three service tiers. The first visit arrives the day after purchase, then every three days, in addition to the normal random customers.
 
 | Route | Tier I | Tier II | Tier III | Base service fees |
 | --- | --- | --- | --- | --- |
@@ -19,6 +17,10 @@ Find **Scavengers** on the **Basic** page of Wild's Network. Each of the five re
 | Common electronics | 6 loose + 2 junk | 2 crates + 4 junk | 3 crates + 6 junk | 250 / 350 / 500 |
 | Asteroid ore | 6 loose + 2 junk | 2 crates + 4 junk | 3 crates + 6 junk | 200 / 300 / 450 |
 | Empty wine bottles | 6 bottles | 12 bottles | 18 bottles | 200 / 300 / 450 |
+| Glass shards | 6 loose | 12 loose | 18 loose | 200 / 300 / 450 |
+| Cables | 6 loose | 12 loose | 18 loose | 200 / 300 / 450 |
+| Empty beer bottles | 6 bottles | 12 bottles | 18 bottles | 200 / 300 / 450 |
+| Screws | 6 loose | 12 loose | 18 loose | 200 / 300 / 450 |
 
 Each 3×3 crate unpacks into 6 original resources. Leave storage space before double-clicking an owned crate. Bottles are the original winemaking containers and arrive without junk or crates.
 
@@ -30,9 +32,9 @@ Call **Scavenger Squad, 72283**, to pause each team independently. After three g
 
 简体中文 · English · Français · Deutsch · 日本語 · Русский · Español · Polski
 
-All eight languages are embedded: no translation companion or Remis runtime is needed. Initial localization used OpenAI GPT-6 Luna at medium reasoning through [Remis](https://github.com/Drlinglong/Remis); short instructions and later wording were added directly by Codex. There are 63 keys per language with structural checks. User testing confirmed multilingual display for the earlier release and the new bottle and phone functionality; this does not establish professional proofreading of every sentence.
+All eight languages are embedded: no translation companion or Remis runtime is needed. Initial localization used OpenAI GPT-6 Luna at medium reasoning through [Remis](https://github.com/Drlinglong/Remis); short instructions and later wording were added directly by Codex. There are 87 keys per language with structural checks. User testing confirmed multilingual display for the earlier release and the new bottle and phone functionality; this does not establish professional proofreading of every sentence.
 
-90 host regressions, native assembly compilation and the native ModScanner pass. See [0.3.0 release and acceptance](docs/RELEASE_0.3.0.zh-CN.md), [build instructions](docs/BUILD.md), and [localization provenance](docs/LOCALIZATION_PROVENANCE.json).
+120 host regressions, native assembly compilation and the native ModScanner pass. See [0.4.0 release and acceptance](docs/RELEASE_0.4.0.zh-CN.md), [build instructions](docs/BUILD.md), and [localization provenance](docs/LOCALIZATION_PROVENANCE.json).
 
 ## Compatibility and source
 

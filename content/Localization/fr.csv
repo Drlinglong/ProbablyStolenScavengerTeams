@@ -62,3 +62,27 @@ phone.resume_reply,"Très bien, l’équipe {0} reprendra ses visites demain, pu
 phone.hangup,Raccrocher
 phone.goodbye,"Très bien, au revoir."
 phone.unavailable,Il est temporairement impossible de modifier le programme de cette équipe. Veuillez nous recontacter plus tard.
+team.glass.material,éclats de verre
+team.glass.service_title,éclats de verre {0}
+team.glass.visitor_name,Récupérateur : éclats de verre
+team.glass.service_description.1,"Wild vous met en contact avec un petit groupe de récupérateurs pour ramasser des éclats de verre. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles. Vous pouvez suspendre leurs visites par téléphone, puis reprendre le service plus tard par téléphone."
+team.glass.service_description.2,Wild a trouvé davantage de récupérateurs pour vous rapporter plus d’éclats de verre. Ils visitent votre boutique tous les trois jours pour vendre ce qu’ils ont ramassé.
+team.glass.service_description.3,Une équipe légendaire de récupérateurs bien équipés explore les quartiers abandonnés pour vous rapporter de grandes quantités d’éclats de verre. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles.
+team.wire.material,câbles
+team.wire.service_title,câbles {0}
+team.wire.visitor_name,Récupérateur : câbles
+team.wire.service_description.1,"Wild vous met en contact avec un petit groupe de récupérateurs pour ramasser des câbles. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles. Vous pouvez suspendre leurs visites par téléphone, puis reprendre le service plus tard par téléphone."
+team.wire.service_description.2,Wild a trouvé davantage de récupérateurs pour vous rapporter plus de câbles. Ils visitent votre boutique tous les trois jours pour vendre ce qu’ils ont ramassé.
+team.wire.service_description.3,Une équipe légendaire de récupérateurs bien équipés explore les quartiers abandonnés pour vous rapporter de grandes quantités de câbles. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles.
+team.beer_bottle.material,bouteilles de bière vides
+team.beer_bottle.service_title,bouteilles de bière vides {0}
+team.beer_bottle.visitor_name,Récupérateur : bouteilles de bière vides
+team.beer_bottle.service_description.1,"Wild vous met en contact avec un petit groupe de récupérateurs pour ramasser des bouteilles de bière vides. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles. Vous pouvez suspendre leurs visites par téléphone, puis reprendre le service plus tard par téléphone."
+team.beer_bottle.service_description.2,Wild a trouvé davantage de récupérateurs pour vous rapporter plus de bouteilles de bière vides. Ils visitent votre boutique tous les trois jours pour vendre ce qu’ils ont ramassé.
+team.beer_bottle.service_description.3,Une équipe légendaire de récupérateurs bien équipés explore les quartiers abandonnés pour vous rapporter de grandes quantités de bouteilles de bière vides. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles.
+team.screws.material,vis
+team.screws.service_title,vis {0}
+team.screws.visitor_name,Récupérateur : vis
+team.screws.service_description.1,"Wild vous met en contact avec un petit groupe de récupérateurs pour ramasser des vis. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles. Vous pouvez suspendre leurs visites par téléphone, puis reprendre le service plus tard par téléphone."
+team.screws.service_description.2,Wild a trouvé davantage de récupérateurs pour vous rapporter plus de vis. Ils visitent votre boutique tous les trois jours pour vendre ce qu’ils ont ramassé.
+team.screws.service_description.3,Une équipe légendaire de récupérateurs bien équipés explore les quartiers abandonnés pour vous rapporter de grandes quantités de vis. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles.

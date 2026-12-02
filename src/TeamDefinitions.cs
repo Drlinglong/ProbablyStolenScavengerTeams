@@ -8,14 +8,18 @@ namespace ScavengerTeams
     {
         internal readonly string Key, MaterialId, SpriteKey;
         internal readonly bool LooseOnly;
+        internal readonly string NativeAtlas, NativeSprite;
+        internal string IconKey => ModEntry.Id + (NativeAtlas == null ? ":" : ".") + SpriteKey;
         internal string MaterialName => Text.For(this, "material");
         internal string VisitorName => Text.For(this, "visitor_name");
         private readonly int firstCost, secondCost, thirdCost;
         internal TeamDefinition(string key, string material, string sprite,
-            int first = 200, int second = 300, int third = 450, bool looseOnly = false)
+            int first = 200, int second = 300, int third = 450, bool looseOnly = false,
+            string nativeAtlas = null, string nativeSprite = null)
         {
             Key = key; MaterialId = material; SpriteKey = sprite;
             LooseOnly = looseOnly;
+            NativeAtlas = nativeAtlas; NativeSprite = nativeSprite;
             firstCost = first; secondCost = second; thirdCost = third;
         }
         internal string CrateId => ModEntry.Id + "." + SpriteKey;
@@ -41,8 +45,17 @@ namespace ScavengerTeams
             "ore_crate");
         internal static readonly TeamDefinition Bottle = new TeamDefinition("bottle", "wine_bottle",
             "bottle_icon", looseOnly: true);
+        internal static readonly TeamDefinition Glass = new TeamDefinition("glass", "glass_shard",
+            "glass_icon", looseOnly: true, nativeAtlas: "Items/items_weapons_melee", nativeSprite: "glass_shard");
+        internal static readonly TeamDefinition Wire = new TeamDefinition("wire", "wire",
+            "wire_icon", looseOnly: true, nativeAtlas: "Items/items_construction", nativeSprite: "wire");
+        internal static readonly TeamDefinition BeerBottle = new TeamDefinition("beer_bottle", "empty_beer_bottle",
+            "beer_bottle_icon", looseOnly: true, nativeAtlas: "Items/items_food", nativeSprite: "empty_beer_bottle");
+        internal static readonly TeamDefinition Screws = new TeamDefinition("screws", "nuts_metal",
+            "screws_icon", looseOnly: true, nativeAtlas: "Items/items_construction", nativeSprite: "nuts_metal_pile");
         internal static readonly IReadOnlyList<TeamDefinition> Crated = Array.AsReadOnly(new[] { Printer, Metal, Electronic, Ore });
-        internal static readonly IReadOnlyList<TeamDefinition> All = Array.AsReadOnly(new[] { Printer, Metal, Electronic, Ore, Bottle });
+        internal static readonly IReadOnlyList<TeamDefinition> All = Array.AsReadOnly(new[] {
+            Printer, Metal, Electronic, Ore, Bottle, Glass, Wire, BeerBottle, Screws });
         internal static TeamDefinition ForCrate(string id) => Crated.FirstOrDefault(t => t.CrateId == id);
         internal static TeamDefinition ForClient(string id) => All.FirstOrDefault(t => t.ClientId == id);
     }

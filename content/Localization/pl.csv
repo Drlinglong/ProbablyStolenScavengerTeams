@@ -62,3 +62,27 @@ phone.resume_reply,"Dobrze, ekipa {0} wznowi wizyty jutro, a potem będzie przyc
 phone.hangup,Zakończ połączenie
 phone.goodbye,"Dobrze, do widzenia."
 phone.unavailable,Nie można teraz zmienić harmonogramu tej ekipy. Skontaktuj się z nami ponownie później.
+team.glass.material,odłamki szkła
+team.glass.service_title,odłamki szkła {0}
+team.glass.visitor_name,Zbieracz: odłamki szkła
+team.glass.service_description.1,"Wild kontaktuje cię z małą grupą zbieraczy, którzy będą zbierać dla ciebie odłamki szkła. Odwiedzają sklep co trzy dni i sprzedają swoje znaleziska. Możesz telefonicznie wstrzymać wizyty, a później wznowić usługę przez telefon."
+team.glass.service_description.2,"Wild znalazł więcej zbieraczy, aby dostarczali ci więcej potrzebnych zasobów: odłamki szkła. Odwiedzają sklep co trzy dni i sprzedają zebrane towary."
+team.glass.service_description.3,"Legendarna, dobrze wyposażona ekipa zapuszcza się w głąb opuszczonych dzielnic, aby zbierać dla ciebie duże ilości zasobów: odłamki szkła. Co trzy dni odwiedzają sklep i sprzedają swoje znaleziska."
+team.wire.material,przewody
+team.wire.service_title,przewody {0}
+team.wire.visitor_name,Zbieracz: przewody
+team.wire.service_description.1,"Wild kontaktuje cię z małą grupą zbieraczy, którzy będą zbierać dla ciebie przewody. Odwiedzają sklep co trzy dni i sprzedają swoje znaleziska. Możesz telefonicznie wstrzymać wizyty, a później wznowić usługę przez telefon."
+team.wire.service_description.2,"Wild znalazł więcej zbieraczy, aby dostarczali ci więcej potrzebnych zasobów: przewody. Odwiedzają sklep co trzy dni i sprzedają zebrane towary."
+team.wire.service_description.3,"Legendarna, dobrze wyposażona ekipa zapuszcza się w głąb opuszczonych dzielnic, aby zbierać dla ciebie duże ilości zasobów: przewody. Co trzy dni odwiedzają sklep i sprzedają swoje znaleziska."
+team.beer_bottle.material,puste butelki po piwie
+team.beer_bottle.service_title,puste butelki po piwie {0}
+team.beer_bottle.visitor_name,Zbieracz: puste butelki po piwie
+team.beer_bottle.service_description.1,"Wild kontaktuje cię z małą grupą zbieraczy, którzy będą zbierać dla ciebie puste butelki po piwie. Odwiedzają sklep co trzy dni i sprzedają swoje znaleziska. Możesz telefonicznie wstrzymać wizyty, a później wznowić usługę przez telefon."
+team.beer_bottle.service_description.2,"Wild znalazł więcej zbieraczy, aby dostarczali ci więcej potrzebnych zasobów: puste butelki po piwie. Odwiedzają sklep co trzy dni i sprzedają zebrane towary."
+team.beer_bottle.service_description.3,"Legendarna, dobrze wyposażona ekipa zapuszcza się w głąb opuszczonych dzielnic, aby zbierać dla ciebie duże ilości zasobów: puste butelki po piwie. Co trzy dni odwiedzają sklep i sprzedają swoje znaleziska."
+team.screws.material,śruby
+team.screws.service_title,śruby {0}
+team.screws.visitor_name,Zbieracz: śruby
+team.screws.service_description.1,"Wild kontaktuje cię z małą grupą zbieraczy, którzy będą zbierać dla ciebie śruby. Odwiedzają sklep co trzy dni i sprzedają swoje znaleziska. Możesz telefonicznie wstrzymać wizyty, a później wznowić usługę przez telefon."
+team.screws.service_description.2,"Wild znalazł więcej zbieraczy, aby dostarczali ci więcej potrzebnych zasobów: śruby. Odwiedzają sklep co trzy dni i sprzedają zebrane towary."
+team.screws.service_description.3,"Legendarna, dobrze wyposażona ekipa zapuszcza się w głąb opuszczonych dzielnic, aby zbierać dla ciebie duże ilości zasobów: śruby. Co trzy dni odwiedzają sklep i sprzedają swoje znaleziska."

@@ -98,9 +98,18 @@ public static class DirectoryMaster
         if (id == FailId && FailAfter-- == 0) throw new Exception("injected factory failure");
         if (Factories.TryGetValue(id, out var factory)) return factory();
         var value = id == "printer_plastic" ? 12 : id == "scrap_metal" ? 10
-            : id == "common_electronic" ? 33 : id == "common_ore" ? 15 : id == "wine_bottle" ? 12 : 1;
+            : id == "common_electronic" ? 33 : id == "common_ore" ? 15 : id == "wine_bottle" ? 12 : id == "glass_shard" ? 2
+            : id == "wire" ? 16 : id == "empty_beer_bottle" ? 5 : id == "nuts_metal" ? 14 : 1;
         var item = new GameItemElement { identifier = id, unitValue = value };
         item.SetShape(new GridShapeBuilder(id == "printer_plastic" ? 2 : 1, id == "printer_plastic" ? 2 : 1));
+        if (id == "glass_shard" || id == "wire" || id == "empty_beer_bottle" || id == "nuts_metal")
+        {
+            var w=id=="glass_shard"?3:id=="empty_beer_bottle"?1:2;
+            var h=id=="glass_shard"?1:id=="empty_beer_bottle"?4:2;
+            item.SetShape(new GridShapeBuilder(w,h).SetDataFill(w,h));
+            item.itemTypes.Add(id=="glass_shard" || id=="empty_beer_bottle" ? "JUNK" : "MATERIAL");
+            item.EnableTag("NATIVE_"+id);
+        }
         if (id == "wine_bottle")
         {
             item.SetShape(new GridShapeBuilder(1,4).SetDataFill(1,4));

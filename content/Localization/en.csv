@@ -62,3 +62,27 @@ phone.resume_reply,"All right, the {0} Squad will resume visits tomorrow, then c
 phone.hangup,Hang up
 phone.goodbye,"All right, goodbye."
 phone.unavailable,You can't change this squad's schedule right now. Please contact us again later.
+team.glass.material,Glass Shards
+team.glass.service_title,Glass Shards {0}
+team.glass.visitor_name,Glass Shards Scavenger
+team.glass.service_description.1,"Wild puts you in touch with a small group of scavengers to collect glass shards for you. They visit the shop every three days to sell their finds. If you no longer need glass shards, you can call to pause their visits and resume the service by phone later."
+team.glass.service_description.2,Wild has found more scavengers to collect more glass shards for you. They visit your shop every three days to sell what they have collected.
+team.glass.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of glass shards for you. They visit your shop every three days to sell their finds."
+team.wire.material,Cables
+team.wire.service_title,Cables {0}
+team.wire.visitor_name,Cables Scavenger
+team.wire.service_description.1,"Wild puts you in touch with a small group of scavengers to collect cables for you. They visit the shop every three days to sell their finds. If you no longer need cables, you can call to pause their visits and resume the service by phone later."
+team.wire.service_description.2,Wild has found more scavengers to collect more cables for you. They visit your shop every three days to sell what they have collected.
+team.wire.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of cables for you. They visit your shop every three days to sell their finds."
+team.beer_bottle.material,Empty Beer Bottles
+team.beer_bottle.service_title,Empty Beer Bottles {0}
+team.beer_bottle.visitor_name,Empty Beer Bottles Scavenger
+team.beer_bottle.service_description.1,"Wild puts you in touch with a small group of scavengers to collect empty beer bottles for you. They visit the shop every three days to sell their finds. If you no longer need empty beer bottles, you can call to pause their visits and resume the service by phone later."
+team.beer_bottle.service_description.2,Wild has found more scavengers to collect more empty beer bottles for you. They visit your shop every three days to sell what they have collected.
+team.beer_bottle.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of empty beer bottles for you. They visit your shop every three days to sell their finds."
+team.screws.material,Screws
+team.screws.service_title,Screws {0}
+team.screws.visitor_name,Screws Scavenger
+team.screws.service_description.1,"Wild puts you in touch with a small group of scavengers to collect screws for you. They visit the shop every three days to sell their finds. If you no longer need screws, you can call to pause their visits and resume the service by phone later."
+team.screws.service_description.2,Wild has found more scavengers to collect more screws for you. They visit your shop every three days to sell what they have collected.
+team.screws.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of screws for you. They visit your shop every three days to sell their finds."

@@ -78,7 +78,7 @@ internal static partial class RegressionTests
             foreach (var locale in new[] { "zh", "en", "fr", "de", "ja", "ru", "es", "pl" })
             {
                 ModHelper.Locale=locale;
-                Require(ModHelper.Locales[locale].Count == 63, "missing localization rows");
+                Require(ModHelper.Locales[locale].Count == 87, "missing localization rows");
                 foreach (var team in TeamDefinitions.All)
                 {
                     foreach (var field in new[] { "material","visitor_name" })
@@ -118,7 +118,7 @@ internal static partial class RegressionTests
         });
         Check("resource titles use Roman levels and crate descriptions retain only the opening warning", () =>
         {
-            var names = new[] { "3D打印耗材", "废金属", "电子元件", "矿石", "空酒瓶" };
+            var names = new[] { "3D打印耗材", "废金属", "电子元件", "矿石", "空酒瓶", "碎玻璃", "线缆", "空啤酒瓶", "螺丝" };
             var roman = new[] { "I", "II", "III" };
             for (var i=0; i<TeamDefinitions.All.Count; i++)
             {

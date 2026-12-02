@@ -7,6 +7,7 @@ namespace ScavengerTeams
     {
         internal const long Number = 72283;
         internal const string DialogKey = ModEntry.Id + ".supply_phone";
+        internal static int ChoiceCount => TeamDefinitions.All.Count + 1;
         private static readonly Func<StorePhoneClient, Dialogue> Handler = Build;
         private static bool registered;
         internal static void Register()

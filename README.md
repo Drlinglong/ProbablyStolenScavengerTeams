@@ -1,3 +1,5 @@
+> Development candidate 0.4.0-dev adds glass shards, cables, empty beer bottles and screws. Each new route sells 6 / 12 / 18 loose native items, no junk or crates, for 200 / 300 / 450 credits. Nine teams share the phone contact. This candidate is pending in-game testing; the public release remains 0.3.0. See [candidate notes](docs/CANDIDATE_0.4.0.zh-CN.md).
+
 # Wild's Scavenger Teams — 0.3.0
 
 Reliable material and empty wine-bottle deliveries for Probably Stolen, purchased through Wild's Network. The author has confirmed the five supply routes and the independent phone pause/resume controls work in game on 0.46D.

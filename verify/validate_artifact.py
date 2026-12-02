@@ -19,7 +19,7 @@ root = Path(__file__).resolve().parents[1]
 package = root / 'package' / 'ScavengerTeams'
 manifest = ET.parse(package / 'manifest.xml').getroot()
 assert manifest.findtext('ID') == 'ps_scavenger_teams'
-assert manifest.findtext('ModVersion') == '0.3.0'
+assert manifest.findtext('ModVersion') == '0.4.0-dev'
 assert manifest.findtext('GameVersions/Version') == '0.46D'
 assert manifest.findtext('Assemblies/Assembly') == 'ScavengerTeams.dll'
 assert not list(manifest.find('Capabilities'))
@@ -31,7 +31,7 @@ for locale in ('zh','en','fr','de','ja','ru','es','pl'):
                            if line.strip() and not line.lstrip().startswith('#')))
     assert all(len(row) == 2 and row[0] for row in rows), path
     keys = [row[0] for row in rows]
-    assert len(keys) == len(set(keys)) == 63, path
+    assert len(keys) == len(set(keys)) == 87, path
     if locale_keys is not None: assert set(keys) == locale_keys
     locale_keys = set(keys)
     tables[locale] = dict(rows)
@@ -75,9 +75,9 @@ for folder in ('src', 'docs', 'content', 'verify'):
 source_sizes = {p.name: len(p.read_text(encoding='utf-8').splitlines()) for p in (root / 'src').glob('*.cs')}
 assert all(size <= 500 for size in source_sizes.values())
 receipt = {
-    'date': '2026-11-08',
-    'status': '0.3.0 release; user accepted all routes, phone menu, pause and resume',
-    'game_build': '26496118',
+    'date': '2026-12-02',
+    'status': '0.4.0 local candidate; four new loose routes and ten-option phone pending in-game testing',
+    'game_build': '26525552',
     'game_bundle_version': '0.46D',
     'mod_version': manifest.findtext('ModVersion'),
     'art_source': 'assets/source/printer-crate-original-style-two-spools-v4.png',

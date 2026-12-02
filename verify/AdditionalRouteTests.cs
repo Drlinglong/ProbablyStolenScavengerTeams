@@ -21,7 +21,7 @@ internal static partial class RegressionTests
 
     private static void RunAdditionalRoutes()
     {
-        Check("all fifteen native upgrade definitions have exact per-route prices and local prerequisites", () =>
+        Check("all twenty-seven native upgrade definitions have exact per-route prices and local prerequisites", () =>
         {
             var ordered = ModHelper.Upgrades.Keys.ToArray(); var index = 0;
             foreach (var team in TeamDefinitions.All) for (var level = 1; level <= 3; level++)
@@ -85,13 +85,13 @@ internal static partial class RegressionTests
                 Require(Guard(out var accepted), "valid route wholesale rejected"); ReleaseGuard(accepted);
             });
         }
-        Check("five due routes append exactly five customers in order and preserve native customers", () =>
+        Check("all due routes append exactly nine customers in order and preserve native customers", () =>
         {
             foreach (var team in TeamDefinitions.All) BuyUpgrade(1, team);
             StoreStation.Day = 11;
             var manager = new StoreClientManager(); var native = new StoreClient { identifier = "native-client" };
             manager.AddClient(native); ModHook.Generate(manager); ModHook.Generate(manager);
-            Require(manager.clientStack.Count == 6 && manager.clientStack[0] == native, "native client replaced or duplicate route");
+            Require(manager.clientStack.Count == TeamDefinitions.All.Count + 1 && manager.clientStack[0] == native, "native client replaced or duplicate route");
             Require(manager.clientStack.Skip(1).Select(c => c.identifier).SequenceEqual(TeamDefinitions.All.Select(t => t.ClientId)), "wrong route ordering");
         });
         Check("route schedules, upgrades and first offers stay independent", () =>

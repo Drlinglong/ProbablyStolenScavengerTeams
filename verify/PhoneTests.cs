@@ -37,18 +37,18 @@ internal static partial class RegressionTests
             try
             {
                 TeamPhoneLayout.Prepare(ui,true);
-                Require(ui.dialogChoiceBubbles.Count==6 && !ReferenceEquals(ui.dialogChoiceBubbles,original),"not six separate slots");
-                for(var i=0;i<6;i++)
+                Require(ui.dialogChoiceBubbles.Count==TeamPhone.ChoiceCount && !ReferenceEquals(ui.dialogChoiceBubbles,original),"not route slots");
+                for(var i=0;i<TeamPhone.ChoiceCount;i++)
                 {
                     var bubble=ui.dialogChoiceBubbles[i];var rect=(UnityEngine.RectTransform)bubble.transform;
                     Require(rect.sizeDelta.x==520 && rect.anchoredPosition.x==0,"not fixed-width single column");
                     Require(!bubble.Fitter.enabled && !bubble.Layout.enabled,"native auto-width remains active");
                     Require(bubble.TMP.enableWordWrapping && bubble.TMP.enableAutoSizing,"long locale text cannot fit");
-                    if(i>0) Require(-rect.anchoredPosition.y>=i*68,"rows overlap");
+                    if(i>0) Require(-rect.anchoredPosition.y>=i*58,"rows overlap");
                 }
-                var last=ui.dialogChoiceBubbles[5];
-                Require(last.index==5 && last.type==1,"wrong cloned click target");
-                TeamPhoneLayout.Prepare(ui,true);Require(ui.dialogChoiceBubbles.Count==6,"duplicated clones");
+                var last=ui.dialogChoiceBubbles[TeamPhone.ChoiceCount-1];
+                Require(last.index==TeamPhone.ChoiceCount-1 && last.type==1,"wrong cloned click target");
+                TeamPhoneLayout.Prepare(ui,true);Require(ui.dialogChoiceBubbles.Count==TeamPhone.ChoiceCount,"duplicated clones");
                 foreach(var viewport in new[]{new UnityEngine.Vector2(640,480),new UnityEngine.Vector2(1280,720),new UnityEngine.Vector2(1920,1080)})
                 {
                     ((UnityEngine.RectTransform)ui.Canvas.transform).rect=new UnityEngine.Rect {width=viewport.x,height=viewport.y};
@@ -62,7 +62,7 @@ internal static partial class RegressionTests
                 Require(original[0].Fitter.enabled && original[0].Layout.enabled,"modified native controls");
                 parent.Canvas=null;
                 TeamPhoneLayout.Prepare(ui,true);
-                Require(ui.dialogChoiceBubbles.Count==6,"missing Canvas should retain all six choices");
+                Require(ui.dialogChoiceBubbles.Count==TeamPhone.ChoiceCount,"missing Canvas should retain all choices");
                 Require(((UnityEngine.RectTransform)ui.dialogChoiceBubbles[0].transform).sizeDelta.x==520,"phone-local fallback missing");
                 TeamPhoneLayout.Prepare(ui,true);
             }
@@ -78,7 +78,7 @@ internal static partial class RegressionTests
             Require(ReferenceEquals(PlayerStore.Instance.PhoneClientDict[8376],native), "changed Wild");
             var contact=PlayerStore.Instance.PhoneClientDict[TeamPhone.Number];
             Require(contact.dialedBefore && contact.phoneState==StorePhoneClient.PhoneState.Regular, "not in phonebook");
-            Require(contact.GetCallDialog().choices.Count==6, "must have five teams and hangup");
+            Require(contact.GetCallDialog().choices.Count==TeamPhone.ChoiceCount, "must have nine teams and hangup");
         });
         Check("phone number collision preserves the existing owner", () =>
         {
@@ -91,9 +91,9 @@ internal static partial class RegressionTests
         });
         Check("unbought routes stay disabled and hangup remains available", () =>
         {
-            var call=Call(); Require(call.choices.Count==6,"wrong menu length");
-            for(var i=0;i<5;i++) Require(!call.IsChoiceEnabledAt(i),"unbought route enabled");
-            var ended=PhoneUIManager.Instance.CallsEnded; SelectPhone(call,5);
+            var call=Call(); Require(call.choices.Count==TeamPhone.ChoiceCount,"wrong menu length");
+            for(var i=0;i<TeamDefinitions.All.Count;i++) Require(!call.IsChoiceEnabledAt(i),"unbought route enabled");
+            var ended=PhoneUIManager.Instance.CallsEnded; SelectPhone(call,TeamPhone.ChoiceCount-1);
             Require(PhoneUIManager.Instance.CallsEnded==ended+1,"call did not end");
         });
         Check("each team pauses independently, cancels only its pending visit, and waits three days", () =>
@@ -101,10 +101,10 @@ internal static partial class RegressionTests
             foreach(var team in TeamDefinitions.All) BuyUpgrade(1,team);
             StoreStation.Day=11;
             var manager=PlayerStore.Instance.storeClientManager;
-            ModHook.Generate(manager); Require(manager.clientStack.Count==5,"missing teams");
+            ModHook.Generate(manager); Require(manager.clientStack.Count==TeamDefinitions.All.Count,"missing teams");
             manager.AddClient(new StoreClient {identifier="native"});
             SelectPhone(Call(),1);
-            Require(manager.clientStack.Count==5 && !manager.clientStack.Any(c=>c.identifier==TeamDefinitions.Metal.ClientId),"wrong queue removal");
+            Require(manager.clientStack.Count==TeamDefinitions.All.Count && !manager.clientStack.Any(c=>c.identifier==TeamDefinitions.Metal.ClientId),"wrong queue removal");
             Require(TeamStateRepository.Read(TeamDefinitions.Metal).resumeAvailableDay==14,"wrong cooldown date");
             StoreStation.Day=13; Require(!Call().IsChoiceEnabledAt(1),"early resume available");
             Require(!TeamSupplyControl.SetPaused(TeamDefinitions.Metal,false),"early resume action succeeded");
@@ -149,13 +149,13 @@ internal static partial class RegressionTests
             Reload(); var queue=new StoreClientManager(); ModHook.Generate(queue);
             Require(queue.clientStack.Count==0,"paused batch requeued on reload");
         });
-        Check("all locales expose exactly six phone options without missing keys", () =>
+        Check("all locales expose all ten phone options without missing keys", () =>
         {
             foreach(var team in TeamDefinitions.All) BuyUpgrade(1,team);
             foreach(var locale in new[]{"zh","en","fr","de","ja","ru","es","pl"})
             {
                 ModHelper.Locale=locale; var menu=Call();
-                Require(menu.choices.Count==6 && !menu.Text.StartsWith("phone."),"missing localized menu");
+                Require(menu.choices.Count==TeamPhone.ChoiceCount && !menu.Text.StartsWith("phone."),"missing localized menu");
                 Require(menu.choices.All(c=>!c.Item1.name.StartsWith("phone.")),"missing option text");
                 Require(menu.choices.All(c=>c.Item2.Text==c.Item1.name && c.Item2.nextDialogue!=null),"wrong native phone dialogue structure");
                 var args=new object[]{new StorePhoneClient{dialogFuncId=TeamPhone.DialogKey},null};
@@ -167,7 +167,7 @@ internal static partial class RegressionTests
         {
             BuyUpgrade(1); BuyUpgrade(1,TeamDefinitions.Bottle);
             var bad="{\"version\":999}"; ModHelper.SetModData(ModEntry.Id,TeamDefinitions.Printer.StateKey,bad);
-            var menu=Call(); Require(menu.choices.Count==6 && !menu.IsChoiceEnabledAt(0) && menu.IsChoiceEnabledAt(4),"bad state broke whole menu");
+            var menu=Call(); Require(menu.choices.Count==TeamPhone.ChoiceCount && !menu.IsChoiceEnabledAt(0) && menu.IsChoiceEnabledAt(4),"bad state broke whole menu");
             Require(ModHelper.GetModData(ModEntry.Id,TeamDefinitions.Printer.StateKey)==bad,"bad state reset");
         });
     }

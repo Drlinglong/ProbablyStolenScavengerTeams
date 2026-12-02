@@ -21,7 +21,7 @@ namespace ScavengerTeams
             ModHook.OnModItemDirectoryInit += CrateItems.Register;
             ModHook.OnGenerateCustomerVeryLate += SafeQueue;
             ModHook.OnGameLoadedLate += DeliveryCoordinator.ClearRuntime;
-            Log.Log("Five supply routes enabled. Services register after new-game/load initialization in the native scavenger category.");
+            Log.Log(TeamDefinitions.All.Count + " supply routes enabled. Services register after new-game/load initialization in the native scavenger category.");
         }
         public void OnDisable()
         {

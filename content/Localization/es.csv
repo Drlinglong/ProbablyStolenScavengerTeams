@@ -62,3 +62,27 @@ phone.resume_reply,"De acuerdo, el equipo {0} volverá a pasar mañana y, despu�
 phone.hangup,Colgar
 phone.goodbye,"De acuerdo, adiós."
 phone.unavailable,De momento no podemos cambiar el horario de este equipo. Vuelve a contactarnos más tarde.
+team.glass.material,fragmentos de vidrio
+team.glass.service_title,fragmentos de vidrio {0}
+team.glass.visitor_name,Chatarrero: fragmentos de vidrio
+team.glass.service_description.1,Wild te pone en contacto con un pequeño grupo de chatarreros que recogerá fragmentos de vidrio para ti. Visitan la tienda cada tres días para vender sus hallazgos. Puedes llamar para pausar las visitas y reanudar el servicio por teléfono más adelante.
+team.glass.service_description.2,Wild ha encontrado más chatarreros para recoger más fragmentos de vidrio para ti. Visitan tu tienda cada tres días para vender lo que han recogido.
+team.glass.service_description.3,Un legendario equipo de chatarreros bien equipado se adentra en los distritos abandonados para recoger grandes cantidades de fragmentos de vidrio para ti. Visitan tu tienda cada tres días para vender sus hallazgos.
+team.wire.material,cables
+team.wire.service_title,cables {0}
+team.wire.visitor_name,Chatarrero: cables
+team.wire.service_description.1,Wild te pone en contacto con un pequeño grupo de chatarreros que recogerá cables para ti. Visitan la tienda cada tres días para vender sus hallazgos. Puedes llamar para pausar las visitas y reanudar el servicio por teléfono más adelante.
+team.wire.service_description.2,Wild ha encontrado más chatarreros para recoger más cables para ti. Visitan tu tienda cada tres días para vender lo que han recogido.
+team.wire.service_description.3,Un legendario equipo de chatarreros bien equipado se adentra en los distritos abandonados para recoger grandes cantidades de cables para ti. Visitan tu tienda cada tres días para vender sus hallazgos.
+team.beer_bottle.material,botellas de cerveza vacías
+team.beer_bottle.service_title,botellas de cerveza vacías {0}
+team.beer_bottle.visitor_name,Chatarrero: botellas de cerveza vacías
+team.beer_bottle.service_description.1,Wild te pone en contacto con un pequeño grupo de chatarreros que recogerá botellas de cerveza vacías para ti. Visitan la tienda cada tres días para vender sus hallazgos. Puedes llamar para pausar las visitas y reanudar el servicio por teléfono más adelante.
+team.beer_bottle.service_description.2,Wild ha encontrado más chatarreros para recoger más botellas de cerveza vacías para ti. Visitan tu tienda cada tres días para vender lo que han recogido.
+team.beer_bottle.service_description.3,Un legendario equipo de chatarreros bien equipado se adentra en los distritos abandonados para recoger grandes cantidades de botellas de cerveza vacías para ti. Visitan tu tienda cada tres días para vender sus hallazgos.
+team.screws.material,tornillos
+team.screws.service_title,tornillos {0}
+team.screws.visitor_name,Chatarrero: tornillos
+team.screws.service_description.1,Wild te pone en contacto con un pequeño grupo de chatarreros que recogerá tornillos para ti. Visitan la tienda cada tres días para vender sus hallazgos. Puedes llamar para pausar las visitas y reanudar el servicio por teléfono más adelante.
+team.screws.service_description.2,Wild ha encontrado más chatarreros para recoger más tornillos para ti. Visitan tu tienda cada tres días para vender lo que han recogido.
+team.screws.service_description.3,Un legendario equipo de chatarreros bien equipado se adentra en los distritos abandonados para recoger grandes cantidades de tornillos para ti. Visitan tu tienda cada tres días para vender sus hallazgos.

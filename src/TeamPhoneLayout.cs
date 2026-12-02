@@ -33,7 +33,7 @@ namespace ScavengerTeams
             panel.SetParent(group.parent, false); // Retain native phone visibility/dragging hierarchy.
             panel.anchorMin = panel.anchorMax = ((RectTransform)group.parent).pivot;
             panel.pivot = new Vector2(1, 1);
-            for (var i = 0; i < 6; i++)
+            for (var i = 0; i < TeamPhone.ChoiceCount; i++)
             {
                 var bubble = Object.Instantiate(template, panel);
                 bubble.index = i;
@@ -70,13 +70,13 @@ namespace ScavengerTeams
             {
                 // Keep a usable phone-local menu if another UI mod removes/reparents Canvas.
                 var group = (RectTransform)native[0].transform.parent;
-                Layout(520, 60, new Vector2(group.anchoredPosition.x + group.sizeDelta.x / 2,
+                Layout(520, 40, new Vector2(group.anchoredPosition.x + group.sizeDelta.x / 2,
                     group.anchoredPosition.y + 240));
                 return;
             }
             var bounds = root.rect;
             var width = Mathf.Clamp(bounds.width * 0.42f, 280, 520);
-            var row = Mathf.Min(68, (bounds.height - 140) / 6);
+            var row = Mathf.Min(68, (bounds.height - 140) / TeamPhone.ChoiceCount);
             // Canvas coordinates -> phone-local coordinates, so the menu stays inside the screen.
             var point = panel.parent.InverseTransformPoint(root.TransformPoint(
                 new Vector3(bounds.xMax - 24, bounds.yMax - 60, 0)));
@@ -84,13 +84,14 @@ namespace ScavengerTeams
         }
         private static void Layout(float width, float row, Vector2 position)
         {
-            panel.sizeDelta = new Vector2(width, row * 6 + 8);
+            panel.sizeDelta = new Vector2(width, row * TeamPhone.ChoiceCount + 8);
             panel.anchoredPosition = position;
-            for (var i = 0; i < 6; i++)
+            for (var i = 0; i < TeamPhone.ChoiceCount; i++)
             {
                 var rect = (RectTransform)choices[i].transform;
                 rect.sizeDelta = new Vector2(width, row - 8);
-                rect.anchoredPosition = new Vector2(0, -i * row - (i == 5 ? 8 : 0));
+                rect.anchoredPosition = new Vector2(0, -i * row - (i == TeamPhone.ChoiceCount - 1 ? 8 : 0));
+                choices[i].TMP.fontSizeMin = Mathf.Min(choices[i].TMP.fontSizeMax * 0.7f, (row - 20) / 2);
             }
         }
         private static void Restore()
@@ -115,7 +116,7 @@ namespace ScavengerTeams
         {
             var contact = PhoneUIManager.Instance.currentPhoneClient;
             TeamPhoneLayout.Prepare(__instance, contact?.dialogFuncId == TeamPhone.DialogKey
-                && __instance.currentDialog?.choices.Count == 6);
+                && __instance.currentDialog?.choices.Count == TeamPhone.ChoiceCount);
         }
     }
 }

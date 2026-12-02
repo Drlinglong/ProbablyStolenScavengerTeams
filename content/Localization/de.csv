@@ -62,3 +62,27 @@ phone.resume_reply,"In Ordnung, der {0}-Trupp nimmt seine Besuche morgen wieder 
 phone.hangup,Auflegen
 phone.goodbye,"In Ordnung, auf Wiedersehen."
 phone.unavailable,Der Zeitplan dieses Trupps kann derzeit nicht geändert werden. Bitte melde dich später wieder.
+team.glass.material,Glasscherben
+team.glass.service_title,Glasscherben {0}
+team.glass.visitor_name,Plünderer: Glasscherben
+team.glass.service_description.1,"Wild vermittelt dir eine kleine Gruppe Plünderer, die Glasscherben für dich sammelt. Sie besuchen den Laden alle drei Tage und verkaufen ihre Funde. Du kannst ihre Besuche telefonisch pausieren und den Dienst später per Telefon wieder aufnehmen."
+team.glass.service_description.2,"Wild hat weitere Plünderer gefunden, die mehr Glasscherben für dich sammeln. Sie besuchen deinen Laden alle drei Tage und verkaufen ihre gesammelten Waren."
+team.glass.service_description.3,"Ein legendäres, gut ausgerüstetes Plündererteam dringt tief in verlassene Viertel vor und sammelt große Mengen an Glasscherben für dich. Alle drei Tage besuchen sie deinen Laden und verkaufen ihre Funde."
+team.wire.material,Kabel
+team.wire.service_title,Kabel {0}
+team.wire.visitor_name,Plünderer: Kabel
+team.wire.service_description.1,"Wild vermittelt dir eine kleine Gruppe Plünderer, die Kabel für dich sammelt. Sie besuchen den Laden alle drei Tage und verkaufen ihre Funde. Du kannst ihre Besuche telefonisch pausieren und den Dienst später per Telefon wieder aufnehmen."
+team.wire.service_description.2,"Wild hat weitere Plünderer gefunden, die mehr Kabel für dich sammeln. Sie besuchen deinen Laden alle drei Tage und verkaufen ihre gesammelten Waren."
+team.wire.service_description.3,"Ein legendäres, gut ausgerüstetes Plündererteam dringt tief in verlassene Viertel vor und sammelt große Mengen an Kabel für dich. Alle drei Tage besuchen sie deinen Laden und verkaufen ihre Funde."
+team.beer_bottle.material,leere Bierflaschen
+team.beer_bottle.service_title,leere Bierflaschen {0}
+team.beer_bottle.visitor_name,Plünderer: leere Bierflaschen
+team.beer_bottle.service_description.1,"Wild vermittelt dir eine kleine Gruppe Plünderer, die leere Bierflaschen für dich sammelt. Sie besuchen den Laden alle drei Tage und verkaufen ihre Funde. Du kannst ihre Besuche telefonisch pausieren und den Dienst später per Telefon wieder aufnehmen."
+team.beer_bottle.service_description.2,"Wild hat weitere Plünderer gefunden, die mehr leere Bierflaschen für dich sammeln. Sie besuchen deinen Laden alle drei Tage und verkaufen ihre gesammelten Waren."
+team.beer_bottle.service_description.3,"Ein legendäres, gut ausgerüstetes Plündererteam dringt tief in verlassene Viertel vor und sammelt für dich massenhaft leere Bierflaschen. Alle drei Tage besuchen sie deinen Laden und verkaufen ihre Funde."
+team.screws.material,Schrauben
+team.screws.service_title,Schrauben {0}
+team.screws.visitor_name,Plünderer: Schrauben
+team.screws.service_description.1,"Wild vermittelt dir eine kleine Gruppe Plünderer, die Schrauben für dich sammelt. Sie besuchen den Laden alle drei Tage und verkaufen ihre Funde. Du kannst ihre Besuche telefonisch pausieren und den Dienst später per Telefon wieder aufnehmen."
+team.screws.service_description.2,"Wild hat weitere Plünderer gefunden, die mehr Schrauben für dich sammeln. Sie besuchen deinen Laden alle drei Tage und verkaufen ihre gesammelten Waren."
+team.screws.service_description.3,"Ein legendäres, gut ausgerüstetes Plündererteam dringt tief in verlassene Viertel vor und sammelt große Mengen an Schrauben für dich. Alle drei Tage besuchen sie deinen Laden und verkaufen ihre Funde."

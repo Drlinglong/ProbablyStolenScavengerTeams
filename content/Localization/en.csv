@@ -86,3 +86,12 @@ team.screws.visitor_name,Screws Scavenger
 team.screws.service_description.1,"Wild puts you in touch with a small group of scavengers to collect screws for you. They visit the shop every three days to sell their finds. If you no longer need screws, you can call to pause their visits and resume the service by phone later."
 team.screws.service_description.2,Wild has found more scavengers to collect more screws for you. They visit your shop every three days to sell what they have collected.
 team.screws.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of screws for you. They visit your shop every three days to sell their finds."
+team.gun_parts.material,Gun Parts
+team.gun_parts.service_title,Gun Parts {0}
+team.gun_parts.visitor_name,Gun Parts Scavenger
+team.gun_parts.crate_name,Crate of Gun Parts
+team.gun_parts.crate_description,Double-click to unpack {0} units of gun parts. Make sure there is enough storage space before opening.
+team.gun_parts.crate_flavor,Six units packed by the team.
+team.gun_parts.service_description.1,"Wild puts you in touch with a small group of scavengers collecting gun parts for you. They also bring a little junk. They visit the shop every three days to sell their finds. If you no longer need gun parts, you can call to pause their visits. You can resume the service by phone later."
+team.gun_parts.service_description.2,Wild has found more scavengers to collect more gun parts for you. They visit every three days and have even packed the materials into crates for easier handling!
+team.gun_parts.service_description.3,"A legendary, well-equipped scavenger team ventures deep into abandoned districts to collect large quantities of gun parts for you. They visit every three days and pack the materials into crates for easier handling!"

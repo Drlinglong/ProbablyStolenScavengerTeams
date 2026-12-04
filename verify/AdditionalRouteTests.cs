@@ -21,13 +21,13 @@ internal static partial class RegressionTests
 
     private static void RunAdditionalRoutes()
     {
-        Check("all twenty-seven native upgrade definitions have exact per-route prices and local prerequisites", () =>
+        Check("all thirty native upgrade definitions have exact per-route prices and local prerequisites", () =>
         {
             var ordered = ModHelper.Upgrades.Keys.ToArray(); var index = 0;
             foreach (var team in TeamDefinitions.All) for (var level = 1; level <= 3; level++)
             {
                 var def = ModHelper.Upgrades[team.UpgradeId(level)];
-                var expected = team == TeamDefinitions.Electronic ? new[] { 250, 350, 500 } : new[] { 200, 300, 450 };
+                var expected = team == TeamDefinitions.Electronic || team == TeamDefinitions.GunParts ? new[] { 250, 350, 500 } : new[] { 200, 300, 450 };
                 Require(def.Cost == expected[level - 1], "wrong service fee");
                 Require(ordered[index++] == team.UpgradeId(level), "route row order changed");
                 Require(level == 1 ? def.Prerequisites == null
@@ -85,7 +85,7 @@ internal static partial class RegressionTests
                 Require(Guard(out var accepted), "valid route wholesale rejected"); ReleaseGuard(accepted);
             });
         }
-        Check("all due routes append exactly nine customers in order and preserve native customers", () =>
+        Check("all due routes append exactly ten customers in order and preserve native customers", () =>
         {
             foreach (var team in TeamDefinitions.All) BuyUpgrade(1, team);
             StoreStation.Day = 11;

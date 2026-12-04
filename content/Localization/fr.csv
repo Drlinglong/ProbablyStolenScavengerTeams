@@ -86,3 +86,12 @@ team.screws.visitor_name,Récupérateur : vis
 team.screws.service_description.1,"Wild vous met en contact avec un petit groupe de récupérateurs pour ramasser des vis. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles. Vous pouvez suspendre leurs visites par téléphone, puis reprendre le service plus tard par téléphone."
 team.screws.service_description.2,Wild a trouvé davantage de récupérateurs pour vous rapporter plus de vis. Ils visitent votre boutique tous les trois jours pour vendre ce qu’ils ont ramassé.
 team.screws.service_description.3,Une équipe légendaire de récupérateurs bien équipés explore les quartiers abandonnés pour vous rapporter de grandes quantités de vis. Ils visitent la boutique tous les trois jours pour vendre leurs trouvailles.
+team.gun_parts.material,Pièces d’armes
+team.gun_parts.service_title,Pièces d’armes {0}
+team.gun_parts.visitor_name,Récupérateur de pièces d’armes
+team.gun_parts.crate_name,Caisse de pièces d’armes
+team.gun_parts.crate_description,Double-cliquez pour obtenir {0} pièces d’armess. Veuillez vous assurer que votre entrepôt dispose de suffisamment d’espace avant d’ouvrir la caisse.
+team.gun_parts.crate_flavor,"6 pièces par caisse, emballées pour vous par l’équipe."
+team.gun_parts.service_description.1,"Grâce au réseau de contacts de Wilde, recrutez un petit groupe de récupérateurs pour vous rapporter des pièces d’armes, ainsi qu’un peu de déchets. Ils passeront à la boutique tous les 3 jours pour vendre leurs trouvailles. Si vous n’avez plus besoin de pièces d’armes, vous pouvez leur téléphoner pour suspendre leurs visites. Vous pourrez reprendre le service par téléphone plus tard."
+team.gun_parts.service_description.2,"Wilde a recruté davantage de récupérateurs pour vous rapporter encore plus de pièces d’armes. Ils passeront à la boutique tous les 3 jours et, pour vous faciliter la tâche, ils ont même emballé cette pièces d’armes !"
+team.gun_parts.service_description.3,"Une équipe légendaire de récupérateurs bien équipés s’aventurera dans la zone abandonnée pour vous rapporter une grande quantité de pièces d’armes. Ils passeront à la boutique tous les 3 jours et, pour vous faciliter la tâche, ils ont même emballé cette pièces d’armes !"

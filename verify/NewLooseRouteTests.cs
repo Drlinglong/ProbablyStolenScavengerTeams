@@ -56,10 +56,10 @@ internal static partial class RegressionTests
         });
         Check("existing released route IDs remain unchanged and four new contracts never share state",()=>
         {
-            var expected=new[]{"printer","metal","electronic","ore","bottle","glass","wire","beer_bottle","screws"};
+            var expected=new[]{"printer","metal","electronic","ore","bottle","glass","wire","beer_bottle","screws","gun_parts"};
             Require(TeamDefinitions.All.Select(t=>t.Key).SequenceEqual(expected),"existing row order moved");
-            Require(TeamDefinitions.All.Select(t=>t.StateKey).Distinct().Count()==9,"state keys collide");
-            Require(TeamDefinitions.Crated.Count==4 && routes.All(t=>t.LooseOnly),"new crate or changed old cargo model");
+            Require(TeamDefinitions.All.Select(t=>t.StateKey).Distinct().Count()==10,"state keys collide");
+            Require(TeamDefinitions.Crated.Count==5 && routes.All(t=>t.LooseOnly),"new crate or changed old cargo model");
             Require(TeamDefinitions.Glass.MaterialId=="glass_shard" && TeamDefinitions.Wire.MaterialId=="wire"
                 && TeamDefinitions.BeerBottle.MaterialId=="empty_beer_bottle" && TeamDefinitions.Screws.MaterialId=="nuts_metal","wrong original resource IDs");
             foreach(var team in routes) Require(team.Cost(1)==200 && team.Cost(2)==300 && team.Cost(3)==450,"premium prices used");

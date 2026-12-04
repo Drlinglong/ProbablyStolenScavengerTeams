@@ -19,7 +19,7 @@ root = Path(__file__).resolve().parents[1]
 package = root / 'package' / 'ScavengerTeams'
 manifest = ET.parse(package / 'manifest.xml').getroot()
 assert manifest.findtext('ID') == 'ps_scavenger_teams'
-assert manifest.findtext('ModVersion') == '0.4.0'
+assert manifest.findtext('ModVersion') == '0.5.0-dev'
 assert manifest.findtext('GameVersions/Version') == '0.46D'
 assert manifest.findtext('Assemblies/Assembly') == 'ScavengerTeams.dll'
 assert not list(manifest.find('Capabilities'))
@@ -31,7 +31,7 @@ for locale in ('zh','en','fr','de','ja','ru','es','pl'):
                            if line.strip() and not line.lstrip().startswith('#')))
     assert all(len(row) == 2 and row[0] for row in rows), path
     keys = [row[0] for row in rows]
-    assert len(keys) == len(set(keys)) == 87, path
+    assert len(keys) == len(set(keys)) == 96, path
     if locale_keys is not None: assert set(keys) == locale_keys
     locale_keys = set(keys)
     tables[locale] = dict(rows)
@@ -50,7 +50,7 @@ assert {p.name for p in package.rglob('*.dll')} == {'ScavengerTeams.dll'}
 image = Image.open(package / 'Textures/Items/printer_crate.png')
 assert image.size == (48, 48) and image.mode == 'RGBA'
 assert image.getchannel('A').getextrema() == (0, 255), 'Missing transparency or opaque object'
-sprite_keys = ['printer_crate', 'metal_crate', 'electronic_crate', 'ore_crate']
+sprite_keys = ['printer_crate', 'metal_crate', 'electronic_crate', 'ore_crate', 'gun_parts_crate']
 sprite_hashes = set()
 for key in sprite_keys:
     path = package / f'Textures/Items/{key}.png'
@@ -58,7 +58,7 @@ for key in sprite_keys:
     assert sprite.size == (48, 48) and sprite.mode == 'RGBA', key
     assert sprite.getchannel('A').getextrema() == (0, 255), key
     sprite_hashes.add(hashlib.sha256(path.read_bytes()).hexdigest())
-assert len(sprite_hashes) == 4, 'Material icons must not be accidental duplicate files'
+assert len(sprite_hashes) == 5, 'Material icons must not be accidental duplicate files'
 bottles = Image.open(package / 'Textures/Items/bottle_icon.png')
 assert bottles.size == (48,48) and bottles.mode == 'RGBA'
 assert bottles.getchannel('A').getextrema() == (0,255)
@@ -66,6 +66,8 @@ assert (root / 'assets/source/bottle-squad-scattered-0.3.0.png').is_file()
 assert (root / 'assets/source/printer-crate-original-style-two-spools-v4.png').is_file()
 assert (root / 'assets/source/printer-crate-generated.png').is_file()
 assert (root / 'assets/source/PROMPT.md').is_file()
+assert (root / 'assets/source/gun-parts-crate-0.5.0.png').is_file()
+assert (root / 'assets/source/PROMPT-gun-parts-0.5.0.md').is_file()
 for folder in ('src', 'docs', 'content', 'verify'):
     for path in (root / folder).rglob('*'):
         if path.suffix.lower() not in ('.cs', '.md', '.xml', '.py', '.csv'):
@@ -75,8 +77,8 @@ for folder in ('src', 'docs', 'content', 'verify'):
 source_sizes = {p.name: len(p.read_text(encoding='utf-8').splitlines()) for p in (root / 'src').glob('*.cs')}
 assert all(size <= 500 for size in source_sizes.values())
 receipt = {
-    'date': '2026-12-02',
-    'status': '0.4.0 release; user confirmed four new loose routes work in game',
+    'date': '2026-12-04',
+    'status': '0.5.0 local candidate; gun-parts route and art pending in-game testing',
     'game_build': '26525552',
     'game_bundle_version': '0.46D',
     'mod_version': manifest.findtext('ModVersion'),

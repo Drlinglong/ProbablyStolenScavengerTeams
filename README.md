@@ -1,3 +1,5 @@
+> Development candidate 0.5.0-dev adds a gun-parts team: service fees 250 / 350 / 500; tier I brings 6 loose parts + 2 junk, tier II 2 crates + 4 junk, tier III 3 crates + 6 junk. The tenth team inherits the existing delivery, discount, unpacking and phone rules. Pending in-game acceptance; public release remains 0.4.0.
+
 # Wild's Scavenger Teams — 0.4.0
 
 Reliable material and empty wine-bottle deliveries for Probably Stolen, purchased through Wild's Network. The author has confirmed the existing five routes and phone controls, and separately tested the four new routes on 0.46D. Glass shards, cables, empty beer bottles and screws arrive as 6 / 12 / 18 loose original items, with no junk or crates.

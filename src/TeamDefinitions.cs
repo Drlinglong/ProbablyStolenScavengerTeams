@@ -53,9 +53,11 @@ namespace ScavengerTeams
             "beer_bottle_icon", looseOnly: true, nativeAtlas: "Items/items_food", nativeSprite: "empty_beer_bottle");
         internal static readonly TeamDefinition Screws = new TeamDefinition("screws", "nuts_metal",
             "screws_icon", looseOnly: true, nativeAtlas: "Items/items_construction", nativeSprite: "nuts_metal_pile");
-        internal static readonly IReadOnlyList<TeamDefinition> Crated = Array.AsReadOnly(new[] { Printer, Metal, Electronic, Ore });
+        internal static readonly TeamDefinition GunParts = new TeamDefinition("gun_parts", "gun_part",
+            "gun_parts_crate", 250, 350, 500);
+        internal static readonly IReadOnlyList<TeamDefinition> Crated = Array.AsReadOnly(new[] { Printer, Metal, Electronic, Ore, GunParts });
         internal static readonly IReadOnlyList<TeamDefinition> All = Array.AsReadOnly(new[] {
-            Printer, Metal, Electronic, Ore, Bottle, Glass, Wire, BeerBottle, Screws });
+            Printer, Metal, Electronic, Ore, Bottle, Glass, Wire, BeerBottle, Screws, GunParts });
         internal static TeamDefinition ForCrate(string id) => Crated.FirstOrDefault(t => t.CrateId == id);
         internal static TeamDefinition ForClient(string id) => All.FirstOrDefault(t => t.ClientId == id);
     }

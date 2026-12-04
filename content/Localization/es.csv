@@ -86,3 +86,12 @@ team.screws.visitor_name,Chatarrero: tornillos
 team.screws.service_description.1,Wild te pone en contacto con un pequeño grupo de chatarreros que recogerá tornillos para ti. Visitan la tienda cada tres días para vender sus hallazgos. Puedes llamar para pausar las visitas y reanudar el servicio por teléfono más adelante.
 team.screws.service_description.2,Wild ha encontrado más chatarreros para recoger más tornillos para ti. Visitan tu tienda cada tres días para vender lo que han recogido.
 team.screws.service_description.3,Un legendario equipo de chatarreros bien equipado se adentra en los distritos abandonados para recoger grandes cantidades de tornillos para ti. Visitan tu tienda cada tres días para vender sus hallazgos.
+team.gun_parts.material,Piezas de armas
+team.gun_parts.service_title,Piezas de armas {0}
+team.gun_parts.visitor_name,Chatarrero de piezas de armas
+team.gun_parts.crate_name,Caja de piezas de armas
+team.gun_parts.crate_description,Haz doble clic para abrir y obtener {0} unidades de piezas de armas. Asegúrate de tener suficiente espacio de almacenamiento antes de abrirla.
+team.gun_parts.crate_flavor,Seis unidades por caja; los miembros del equipo te las han empaquetado.
+team.gun_parts.service_description.1,"A través de la red de contactos de Wilde, puedes contratar a un pequeño grupo de chatarreros para que recoja piezas de armas. También traerán una pequeña cantidad de basura. Visitarán la tienda cada 3 días para vender lo que hayan recogido. Si ya no necesitas piezas de armas, puedes llamar para pausar sus visitas. Más adelante podrás reanudar el servicio por teléfono."
+team.gun_parts.service_description.2,"Wilde ha conseguido contactar con más chatarreros para que recojan más piezas de armas. Visitarán la tienda cada 3 días y, para que te resulte más fácil recibirla, ¡incluso han empaquetado las piezas de armas!"
+team.gun_parts.service_description.3,"Una cuadrilla legendaria de chatarreros bien equipada se adentrará en la zona abandonada para recoger grandes cantidades de piezas de armas. Visitarán la tienda cada 3 días y, para que te resulte más fácil recibirla, ¡incluso han empaquetado las piezas de armas!"

@@ -86,3 +86,12 @@ team.screws.visitor_name,ネジのスカベンジャー
 team.screws.service_description.1,Wildの人脈を通じて、ネジを集める少人数のスカベンジャーと連絡を取ります。彼らは3日ごとに店を訪れ、拾った品を販売します。不要になったら電話で訪問を一時停止でき、その後も電話で再開できます。
 team.screws.service_description.2,Wildは、より多くのネジを集めるために仲間を増やしました。彼らは3日ごとに店を訪れ、集めた品を販売します。
 team.screws.service_description.3,装備の整った伝説のスカベンジャーチームが放棄地区の奥深くまで入り、大量のネジを集めます。彼らは3日ごとに店を訪れ、拾った品を販売します。
+team.gun_parts.material,銃の部品
+team.gun_parts.service_title,銃の部品{0}
+team.gun_parts.visitor_name,銃の部品のスカベンジャー
+team.gun_parts.crate_name,銃の部品のクレート
+team.gun_parts.crate_description,ダブルクリックして開封すると、銃の部品を{0}個入手できます。開封する前に、倉庫に十分な空きがあることを確認してください。
+team.gun_parts.crate_flavor,6個入り1箱。隊員が代わりに梱包してくれました。
+team.gun_parts.service_description.1,ワイルドの人脈を通じて少人数のスカベンジャーを雇い、銃の部品を集めてもらいます。少量のゴミも持ち帰ります。彼らは3日ごとに店を訪れ、拾い集めた品を販売します。銃の部品が不要になったら、電話で訪問を一時停止できます。その後も電話でサービスを再開できます。
+team.gun_parts.service_description.2,ワイルドがさらに多くのスカベンジャーに連絡し、銃の部品をもっと集めてもらいました。彼らは3日ごとに店を訪れます。受け取りやすいよう、なんと銃の部品を梱包までしてくれました！
+team.gun_parts.service_description.3,装備の整った伝説のスカベンジャー部隊が廃墟地区の奥深くまで踏み込み、大量の銃の部品を集めてくれます。彼らは3日ごとに店を訪れます。受け取りやすいよう、なんと銃の部品を梱包までしてくれました！

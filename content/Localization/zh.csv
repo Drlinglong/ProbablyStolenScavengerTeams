@@ -86,3 +86,12 @@ team.screws.visitor_name,螺丝拾荒者
 team.screws.service_description.1,通过王尔德的人脉网络联络一小批拾荒者为你收集螺丝。他们将每隔三天造访一次店铺，出售拾荒所得。如果你不再需要螺丝，可以打电话暂时停止让他们上门。之后仍可通过电话重启服务。
 team.screws.service_description.2,王尔德联络到了更多的拾荒者为你收集更多的螺丝，他们将每隔三天造访一次店铺，把收集到的螺丝送来出售。
 team.screws.service_description.3,一支装备精良的传奇拾荒者小队将深入废弃区，为你收集大量的螺丝，他们将每隔三天造访一次店铺，出售拾荒所得。
+team.gun_parts.material,枪械零件
+team.gun_parts.service_title,枪械零件{0}
+team.gun_parts.visitor_name,枪械零件拾荒者
+team.gun_parts.crate_name,1箱枪械零件
+team.gun_parts.crate_description,双击打开，获得{0}个枪械零件。打开前请确保有足够的仓库空间。
+team.gun_parts.crate_flavor,六件一箱，队员替你打包好了。
+team.gun_parts.service_description.1,通过王尔德的人脉网络联络一小批拾荒者为你收集枪械零件，同时还会带来少量垃圾。他们将每隔三天造访一次店铺，出售拾荒所得。如果你不再需要枪械零件，可以打电话暂时停止让他们上门。之后仍可通过电话重启服务。
+team.gun_parts.service_description.2,王尔德联络到了更多的拾荒者为你收集更多的枪械零件，他们将每隔三天造访一次店铺，为了方便你接收，他们甚至将这些枪械零件打包好了！
+team.gun_parts.service_description.3,一支装备精良的传奇拾荒者小队将深入废弃区，为你收集大量的枪械零件，他们将每隔三天造访一次店铺，为了方便你接收，他们甚至将这些枪械零件打包好了！

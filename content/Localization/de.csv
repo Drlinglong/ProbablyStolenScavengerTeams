@@ -86,3 +86,12 @@ team.screws.visitor_name,Plünderer: Schrauben
 team.screws.service_description.1,"Wild vermittelt dir eine kleine Gruppe Plünderer, die Schrauben für dich sammelt. Sie besuchen den Laden alle drei Tage und verkaufen ihre Funde. Du kannst ihre Besuche telefonisch pausieren und den Dienst später per Telefon wieder aufnehmen."
 team.screws.service_description.2,"Wild hat weitere Plünderer gefunden, die mehr Schrauben für dich sammeln. Sie besuchen deinen Laden alle drei Tage und verkaufen ihre gesammelten Waren."
 team.screws.service_description.3,"Ein legendäres, gut ausgerüstetes Plündererteam dringt tief in verlassene Viertel vor und sammelt große Mengen an Schrauben für dich. Alle drei Tage besuchen sie deinen Laden und verkaufen ihre Funde."
+team.gun_parts.material,Waffenteile
+team.gun_parts.service_title,Waffenteile {0}
+team.gun_parts.visitor_name,Waffenteile-Plünderer
+team.gun_parts.crate_name,Kiste mit Waffenteilen
+team.gun_parts.crate_description,"Doppelklicken, um {0} Einheiten Waffenteile zu erhalten. Stelle vor dem Öffnen sicher, dass im Lager genügend Platz ist."
+team.gun_parts.crate_flavor,6 Stück pro Kiste – dein Team hat sie für dich verpackt.
+team.gun_parts.service_description.1,"Über Wildes Netzwerk an Kontakten heuerst du eine kleine Gruppe Schrottsammler an, die für dich Waffenteile sammelt und nebenbei auch etwas Müll mitbringt. Sie kommen alle 3 Tage in den Laden und verkaufen ihre Fundstücke. Wenn du Waffenteile nicht mehr benötigst, kannst du ihre Besuche telefonisch pausieren. Später kannst du den Dienst per Telefon wieder aufnehmen."
+team.gun_parts.service_description.2,"Wilde hat weitere Schrottsammler angeheuert, die für dich mehr Waffenteile sammeln. Sie kommen alle 3 Tage in den Laden. Damit du die Ware leichter entgegennehmen kannst, haben sie das Waffenteile sogar für dich verpackt!"
+team.gun_parts.service_description.3,"Ein legendäres, bestens ausgerüstetes Schrottsammlerteam dringt tief ins Ödland vor, um große Mengen Waffenteile für dich zu sammeln. Sie kommen alle 3 Tage in den Laden. Damit du die Ware leichter entgegennehmen kannst, haben sie das Waffenteile sogar für dich verpackt!"

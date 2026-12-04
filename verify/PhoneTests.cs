@@ -44,7 +44,7 @@ internal static partial class RegressionTests
                     Require(rect.sizeDelta.x==520 && rect.anchoredPosition.x==0,"not fixed-width single column");
                     Require(!bubble.Fitter.enabled && !bubble.Layout.enabled,"native auto-width remains active");
                     Require(bubble.TMP.enableWordWrapping && bubble.TMP.enableAutoSizing,"long locale text cannot fit");
-                    if(i>0) Require(-rect.anchoredPosition.y>=i*58,"rows overlap");
+                    if(i>0) Require(-rect.anchoredPosition.y>=i*(580f/TeamPhone.ChoiceCount),"rows overlap");
                 }
                 var last=ui.dialogChoiceBubbles[TeamPhone.ChoiceCount-1];
                 Require(last.index==TeamPhone.ChoiceCount-1 && last.type==1,"wrong cloned click target");
@@ -78,7 +78,7 @@ internal static partial class RegressionTests
             Require(ReferenceEquals(PlayerStore.Instance.PhoneClientDict[8376],native), "changed Wild");
             var contact=PlayerStore.Instance.PhoneClientDict[TeamPhone.Number];
             Require(contact.dialedBefore && contact.phoneState==StorePhoneClient.PhoneState.Regular, "not in phonebook");
-            Require(contact.GetCallDialog().choices.Count==TeamPhone.ChoiceCount, "must have nine teams and hangup");
+            Require(contact.GetCallDialog().choices.Count==TeamPhone.ChoiceCount, "must have ten teams and hangup");
         });
         Check("phone number collision preserves the existing owner", () =>
         {
@@ -149,7 +149,7 @@ internal static partial class RegressionTests
             Reload(); var queue=new StoreClientManager(); ModHook.Generate(queue);
             Require(queue.clientStack.Count==0,"paused batch requeued on reload");
         });
-        Check("all locales expose all ten phone options without missing keys", () =>
+        Check("all locales expose all eleven phone options without missing keys", () =>
         {
             foreach(var team in TeamDefinitions.All) BuyUpgrade(1,team);
             foreach(var locale in new[]{"zh","en","fr","de","ja","ru","es","pl"})

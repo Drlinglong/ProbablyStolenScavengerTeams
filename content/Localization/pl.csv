@@ -86,3 +86,12 @@ team.screws.visitor_name,Zbieracz: śruby
 team.screws.service_description.1,"Wild kontaktuje cię z małą grupą zbieraczy, którzy będą zbierać dla ciebie śruby. Odwiedzają sklep co trzy dni i sprzedają swoje znaleziska. Możesz telefonicznie wstrzymać wizyty, a później wznowić usługę przez telefon."
 team.screws.service_description.2,"Wild znalazł więcej zbieraczy, aby dostarczali ci więcej potrzebnych zasobów: śruby. Odwiedzają sklep co trzy dni i sprzedają zebrane towary."
 team.screws.service_description.3,"Legendarna, dobrze wyposażona ekipa zapuszcza się w głąb opuszczonych dzielnic, aby zbierać dla ciebie duże ilości zasobów: śruby. Co trzy dni odwiedzają sklep i sprzedają swoje znaleziska."
+team.gun_parts.material,Części broni
+team.gun_parts.service_title,Części broni {0}
+team.gun_parts.visitor_name,Zbieracz części broni
+team.gun_parts.crate_name,Skrzynia części broni
+team.gun_parts.crate_description,"Kliknij dwukrotnie, aby otrzymać {0} szt. części broni. Przed otwarciem upewnij się, że masz wystarczająco dużo miejsca w magazynie."
+team.gun_parts.crate_flavor,"6 sztuk w każdej skrzyni, członkowie drużyny spakowali je za ciebie."
+team.gun_parts.service_description.1,"Za pośrednictwem swojej siatki kontaktów Wilde zwerbuje niewielką grupę zbieraczy części broni, którzy będą zbierać dla ciebie części broni, a przy okazji przyniosą trochę śmieci. Co 3 dni będą odwiedzać sklep i sprzedawać to, co udało im się znaleźć. Jeśli nie potrzebujesz już zasobów takich jak części broni, możesz telefonicznie wstrzymać wizyty. Później możesz wznowić usługę przez telefon."
+team.gun_parts.service_description.2,"Wilde zwerbował więcej zbieraczy części broni, którzy przyniosą ci więcej części broni. Co 3 dni będą odwiedzać sklep, a żeby ułatwić ci odbiór, spakowali części broni w skrzynie!"
+team.gun_parts.service_description.3,"Dobrze wyposażona, legendarna drużyna zbieraczy części broni wyruszy w głąb opuszczonej strefy, by zebrać dla ciebie mnóstwo części broni. Co 3 dni będą odwiedzać sklep, a żeby ułatwić ci odbiór, spakowali części broni w skrzynie!"

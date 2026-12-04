@@ -99,7 +99,7 @@ public static class DirectoryMaster
         if (Factories.TryGetValue(id, out var factory)) return factory();
         var value = id == "printer_plastic" ? 12 : id == "scrap_metal" ? 10
             : id == "common_electronic" ? 33 : id == "common_ore" ? 15 : id == "wine_bottle" ? 12 : id == "glass_shard" ? 2
-            : id == "wire" ? 16 : id == "empty_beer_bottle" ? 5 : id == "nuts_metal" ? 14 : 1;
+            : id == "wire" ? 16 : id == "empty_beer_bottle" ? 5 : id == "nuts_metal" ? 14 : id == "gun_part" ? 25 : 1;
         var item = new GameItemElement { identifier = id, unitValue = value };
         item.SetShape(new GridShapeBuilder(id == "printer_plastic" ? 2 : 1, id == "printer_plastic" ? 2 : 1));
         if (id == "glass_shard" || id == "wire" || id == "empty_beer_bottle" || id == "nuts_metal")
@@ -109,6 +109,18 @@ public static class DirectoryMaster
             item.SetShape(new GridShapeBuilder(w,h).SetDataFill(w,h));
             item.itemTypes.Add(id=="glass_shard" || id=="empty_beer_bottle" ? "JUNK" : "MATERIAL");
             item.EnableTag("NATIVE_"+id);
+        }
+        if (id == "gun_part")
+        {
+            item.SetShape(new GridShapeBuilder(3,2).SetDataFill(3,2));
+            item.itemTypes.Add("MATERIAL");
+            item.EnableTag("CAN_USE_ON_NON_OWNED_TAG");
+            item.EnableTag("GUN_PART_FACTORY_TAG");
+            item.maySelectSlotItemFunc=(a,b,c)=>true;
+            item.canSelectSlotItemFunc=(a,b,c)=>true;
+            item.mayThisTargetItemFunc=(a,b)=>true;
+            item.canThisTargetItemFunc=(a,b)=>true;
+            item.onThisTargetItemFunc=(a,b)=>a.Destroy();
         }
         if (id == "wine_bottle")
         {

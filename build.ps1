@@ -8,7 +8,7 @@ if (!$GameRoot -or !$Compiler) {
 }
 $managed = Join-Path $GameRoot 'Probably Stolen_Data\Managed'
 $packageRoot = Join-Path $PSScriptRoot 'package\ScavengerTeams'
-foreach ($spriteKey in @('printer_crate','metal_crate','electronic_crate','ore_crate')) {
+foreach ($spriteKey in @('printer_crate','metal_crate','electronic_crate','ore_crate','gun_parts_crate')) {
     if (!(Test-Path -LiteralPath (Join-Path $PSScriptRoot ('content\Textures\Items\' + $spriteKey + '.png')))) {
         throw "Missing crate art: $spriteKey. Refusing to package an incomplete mod."
     }

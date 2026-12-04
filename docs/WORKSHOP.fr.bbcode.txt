@@ -9,9 +9,10 @@ Ouvrez le Réseau de Wild, trouvez la catégorie Récupérateurs sur la page Bas
 
 [h2]Fonctionnalités[/h2]
 [list]
-[*]Neuf fournisseurs indépendants : filament d’imprimante 3D, ferraille, composants électroniques courants, minerai d’astéroïdes, bouteilles de vin vides, éclats de verre, câbles, bouteilles de bière vides et vis.
+[*]Dix fournisseurs indépendants : filament d’imprimante 3D, ferraille, composants électroniques courants, minerai d’astéroïdes, bouteilles de vin vides, éclats de verre, câbles, bouteilles de bière vides, vis et pièces d’armes.
+[*]Pièces d’armes : frais de service de 250 / 350 / 500 crédits. Niveau I : 6 pièces en vrac et 2 rebuts ; niveau II : 2 caisses et 4 rebuts ; niveau III : 3 caisses et 6 rebuts. Chaque caisse contient 6 pièces d’armes d’origine.
 [*]La première visite a lieu le lendemain de l’achat, puis une visite a lieu tous les trois jours. Ces fournisseurs s’ajoutent aux clients habituels qui apparaissent aléatoirement.
-[*]Pour les quatre équipes de matériaux : Le niveau I apporte 6 ressources en vrac et 2 objets de rebut. Le niveau II apporte 2 caisses de ressources et 4 objets de rebut. Le niveau III apporte 3 caisses de ressources et 6 objets de rebut.
+[*]Pour les cinq équipes de matériaux en caisses : Le niveau I apporte 6 ressources en vrac et 2 objets de rebut. Le niveau II apporte 2 caisses de ressources et 4 objets de rebut. Le niveau III apporte 3 caisses de ressources et 6 objets de rebut.
 [*]Les équipes de bouteilles de vin, d’éclats de verre, de câbles, de bouteilles de bière et de vis apportent chacune 6 / 12 / 18 objets d’origine en vrac aux niveaux I / II / III, sans rebuts ni caisses. Frais de service : 200 / 300 / 450 crédits. Les bouteilles de vin conservent leur usage pour la vinification.
 [*]Les caisses de ressources facilitent la réception et le stockage des grosses livraisons. Chacune occupe 3×3 cases et contient 6 unités de sa ressource. Double-cliquez sur une caisse en votre possession pour la déballer ; assurez-vous d’avoir assez d’espace de stockage au préalable.
 [*]Achetez des articles individuellement au prix normal, ou achetez toute la cargaison restante, rebuts compris. Le prix de gros est réduit de moitié lors de la première visite de cette équipe, puis de 15 % lors des visites suivantes.

@@ -1,30 +1,31 @@
 {
-  "version": "0.4.0",
-  "published_date_author_timezone": "2026-12-02 Australia/Sydney",
+  "version": "0.5.0",
+  "published_date_author_timezone": "2026-12-04 Australia/Sydney",
   "workshop_item_id": "3835169100",
   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3835169100",
   "app_id": 4348910,
   "visibility": "public",
   "content_upload": "SteamCMD Committing update...Success",
-  "content_manifest_id": "582680390155365507",
-  "content_size": "202916",
+  "content_manifest_id": "3036802655749385533",
+  "content_size": "223876",
   "content_snapshot_sha256": {
     "content/LICENSE": "57cdcb0e7a4f0e71657c5fb229d2b13311e6997696d4005850c70ec14a0ba5f6",
-    "content/manifest.xml": "e244c34c61e885a6b213ab29fb83253f581da63fcd8ea347d740d3601188cb75",
-    "content/README.zh-CN.md": "e7600065722501c2363c1a1a23be70c58e1e9a6a65b7875ea6e24d68343540a8",
-    "content/ScavengerTeams.dll": "c635819ee293576df06df2ac6bab4d741f3f53390f64052927bd605a19395697",
-    "content/Localization/de.csv": "ea04aa233ec69d45cc8e53647416b8a36982ab311714d4d7c6a1214788a6b907",
-    "content/Localization/en.csv": "6629cc87e3952707724783e8e2ba066b73752ef11ae04ec6bbf47b286d39fea4",
-    "content/Localization/es.csv": "e88afdd24bf591d74ce672b51d5a44957420670c1579e7b62200f7f9f62cf434",
-    "content/Localization/fr.csv": "13aef00da3b3375e2da4c55480db377a499b66ef21a3b0faef71ecfb8d9926ea",
-    "content/Localization/ja.csv": "490452da8c5cfc8731a54593a8f7a5e3a02777905417a9e7bd6b5ecc8f86cbf5",
-    "content/Localization/pl.csv": "a4f84c8cf04eb4e15ededff4ab3bad53ca98d9728cd9de6d7f1f6f5c5d755bab",
-    "content/Localization/ru.csv": "8386fbae8b79e569abd968e77d5737e15603eae56ac8a8dea7b09234fde81f38",
-    "content/Localization/zh-CN.csv": "7267531d0ffa59334d239e5ec6a95301ffbba856f24e9d2bdccfa41b785f2bf4",
-    "content/Localization/zh-Hans.csv": "7267531d0ffa59334d239e5ec6a95301ffbba856f24e9d2bdccfa41b785f2bf4",
-    "content/Localization/zh.csv": "7267531d0ffa59334d239e5ec6a95301ffbba856f24e9d2bdccfa41b785f2bf4",
+    "content/manifest.xml": "fb4c032e64ab1d30eba0a2d44ed106ffa2c8c0d40d05dc44acb7f08ce41082e1",
+    "content/README.zh-CN.md": "e46b3aa0a2cf745003adc169d8f2aa3782a69e9e43b4c59081244d0c601ad05f",
+    "content/ScavengerTeams.dll": "fbed304878937de22eeafc2ce6a1c6fb6ff32be6b1cfb56ad6ba99dd5022c5f2",
+    "content/Localization/de.csv": "ed4208ea347e20aafd271d418b72c0a61e086f815a26c6e7089340a91b8cab09",
+    "content/Localization/en.csv": "1a4d15afde82f36ff7d9cf4796c3e7e6c797b83e0cc63f14937aec6ccb80100f",
+    "content/Localization/es.csv": "0e3bfa0cb9107d7c3538e586014f0a3d48b7b3fb1323e07ea9a3638706fc7c5a",
+    "content/Localization/fr.csv": "d7b3f562185da289114f1a5fc994aff9c4da3fd6170d1632cc42b96e3db0db43",
+    "content/Localization/ja.csv": "713ec6983580c6d0e1925b1397063f19770d803c2da4baac0af5f64b475c9756",
+    "content/Localization/pl.csv": "53986bbfbdd53dbf0a4123ec7179c0816c059c3be03d11ad8a23d47c9382dbd7",
+    "content/Localization/ru.csv": "b6c307f4e6641f0129530b37e45efabc0c5f8c0816e1bbb2604b01a869a63a70",
+    "content/Localization/zh-CN.csv": "5f36af8f4a3eee98bd544ac7fa55b0df39f63d0ac985dff8dfb5a2bfa2cf041a",
+    "content/Localization/zh-Hans.csv": "5f36af8f4a3eee98bd544ac7fa55b0df39f63d0ac985dff8dfb5a2bfa2cf041a",
+    "content/Localization/zh.csv": "5f36af8f4a3eee98bd544ac7fa55b0df39f63d0ac985dff8dfb5a2bfa2cf041a",
     "content/Textures/Items/bottle_icon.png": "073e19c8433e5a44c51de53d91305ed33dbed2a85ecbfea44d7ed7076ed0ca0a",
     "content/Textures/Items/electronic_crate.png": "b6c68826a521822326febc6603f8e0dd5b7e46da886d1a7b3d00c668e5bb7230",
+    "content/Textures/Items/gun_parts_crate.png": "90ef9b4aa5ee664a768ffecfbbbe68f6614175e52bc70feaaa135e69470996c1",
     "content/Textures/Items/metal_crate.png": "9039e77ab9135c4c493eefd291b7bbcbffbdf8034b684793e84f0dd439b7aadd",
     "content/Textures/Items/ore_crate.png": "2d470edf9c5b9813fd42209915150236d607702ace73932a28fd87f3aef25210",
     "content/Textures/Items/printer_crate.png": "0c4503d693f1fa682d019657935d77649972a9def7ba6a0045b836edd6acdb77"
@@ -37,70 +38,70 @@
       "steam_language": "english",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "ff8b63697e8a4b05331382b06730922e3e289434ffe28d74038d8fa1d7698381",
+      "expected_sha256": "a3511f42c3b52c20ba4e132b532e9a5940aa8538d9d7ecf4efe5ce16b96fbbae",
       "verified": true,
-      "actual_sha256": "ff8b63697e8a4b05331382b06730922e3e289434ffe28d74038d8fa1d7698381"
+      "actual_sha256": "a3511f42c3b52c20ba4e132b532e9a5940aa8538d9d7ecf4efe5ce16b96fbbae"
     },
     "zh-CN": {
       "steam_language": "schinese",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "eaab47f4da94c2311a4a9355a92f251283ff65fb320726768140fa0f733c1b7f",
+      "expected_sha256": "5271c35e9ddf376583d58685060e50258749ecf626004798dbaef2f7b9a441de",
       "verified": true,
-      "actual_sha256": "eaab47f4da94c2311a4a9355a92f251283ff65fb320726768140fa0f733c1b7f"
+      "actual_sha256": "5271c35e9ddf376583d58685060e50258749ecf626004798dbaef2f7b9a441de"
     },
     "fr": {
       "steam_language": "french",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "29af879fdab70baa1825acf461de6d7e0f1eb20750b4fefbe141f5aaf7129ecd",
+      "expected_sha256": "5608e69ffb88d44f8eb316e9083e3d2b120ae6c5911ebef0a23db9d8fe9075b6",
       "verified": true,
-      "actual_sha256": "29af879fdab70baa1825acf461de6d7e0f1eb20750b4fefbe141f5aaf7129ecd"
+      "actual_sha256": "5608e69ffb88d44f8eb316e9083e3d2b120ae6c5911ebef0a23db9d8fe9075b6"
     },
     "de": {
       "steam_language": "german",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "13a83dbda33b4f2b4aea5b411466e3d040d722f8d5d7821a60a07bd879075869",
+      "expected_sha256": "5660bbd168681cec7496814788daec8c9c754bccb52c45da65e7253fff6f47ab",
       "verified": true,
-      "actual_sha256": "13a83dbda33b4f2b4aea5b411466e3d040d722f8d5d7821a60a07bd879075869"
+      "actual_sha256": "5660bbd168681cec7496814788daec8c9c754bccb52c45da65e7253fff6f47ab"
     },
     "ja": {
       "steam_language": "japanese",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "16af8f4ebcac7cecda94304d5e6fe04f3366feb2510a7f5686cf88c9dbc1244f",
+      "expected_sha256": "20ab48f8a31e773613b5a72ebdacc017aafcfd23b3e9e0749fed85582e8a3b88",
       "verified": true,
-      "actual_sha256": "16af8f4ebcac7cecda94304d5e6fe04f3366feb2510a7f5686cf88c9dbc1244f"
+      "actual_sha256": "20ab48f8a31e773613b5a72ebdacc017aafcfd23b3e9e0749fed85582e8a3b88"
     },
     "ru": {
       "steam_language": "russian",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "a8326ca7963da67a7825ef7fdbdaeef45a2e58864281e7b5ce55db9b426d901e",
+      "expected_sha256": "289da22c5dec21339d3021ca9c921e7ab46dbf755088c61b21915ce8e6e2d663",
       "verified": true,
-      "actual_sha256": "a8326ca7963da67a7825ef7fdbdaeef45a2e58864281e7b5ce55db9b426d901e"
+      "actual_sha256": "289da22c5dec21339d3021ca9c921e7ab46dbf755088c61b21915ce8e6e2d663"
     },
     "es": {
       "steam_language": "spanish",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "8c4a6dcf8ce06586cc0af63535f9cfc379a91433b88edd6a1c79cf61dcf57c35",
+      "expected_sha256": "cca2b2d1fa8c9f6cf5295f30a3d866c2c643ab4bacdd52725a379407a9e28bd2",
       "verified": true,
-      "actual_sha256": "8c4a6dcf8ce06586cc0af63535f9cfc379a91433b88edd6a1c79cf61dcf57c35"
+      "actual_sha256": "cca2b2d1fa8c9f6cf5295f30a3d866c2c643ab4bacdd52725a379407a9e28bd2"
     },
     "pl": {
       "steam_language": "polish",
       "result": 1,
       "needs_legal_agreement": false,
-      "expected_sha256": "4e1dc1cc5616029258acf29d1c98b23fa829dbfd0a35d3779c8ff58b44996540",
+      "expected_sha256": "20d418c30a85f7e24df40e17985e25e6e60619f359967d10fc83ebdbee9642a3",
       "verified": true,
-      "actual_sha256": "4e1dc1cc5616029258acf29d1c98b23fa829dbfd0a35d3779c8ff58b44996540"
+      "actual_sha256": "20d418c30a85f7e24df40e17985e25e6e60619f359967d10fc83ebdbee9642a3"
     }
   },
-  "github_release": "https://github.com/Drlinglong/ProbablyStolenScavengerTeams/releases/tag/v0.4.0",
-  "github_release_tag": "v0.4.0",
-  "github_release_commit": "e70c8cda42097155fce8017daf393718172a3468",
-  "release_zip_sha256": "047311b7ef5fa7742df9a670735e63cda4f289a2b82124d1727cfc743410af4b",
+  "github_release": "https://github.com/Drlinglong/ProbablyStolenScavengerTeams/releases/tag/v0.5.0",
+  "github_release_tag": "v0.5.0",
+  "github_release_commit": "9f3787672bcf313a56c2537344a0bc4da3a5a8f0",
+  "release_zip_sha256": "80c7ad089233f08d369cae1aade66ed08617f1a2d0a252463fa09435bfbab849",
   "private_test_money_mod": "Excluded; not pushed or uploaded"
 }
